@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/Itens de Solução/">
+    <File Path="README.md" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="src/SqliteOutbox.Worker/SqliteOutbox.Worker.csproj" />
+  </Folder>
+</Solution>
