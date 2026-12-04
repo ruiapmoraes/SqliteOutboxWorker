@@ -1,0 +1,9 @@
+**/bin
+**/obj
+**/data
+.vs
+.git
+.gitignore
+*.db
+*.db-shm
+*.db-wal

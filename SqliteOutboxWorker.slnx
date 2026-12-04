@@ -1,5 +1,7 @@
 <Solution>
   <Folder Name="/Itens de Solução/">
+    <File Path=".dockerignore" />
+    <File Path="Dockerfile" />
     <File Path="README.md" />
   </Folder>
   <Folder Name="/src/">

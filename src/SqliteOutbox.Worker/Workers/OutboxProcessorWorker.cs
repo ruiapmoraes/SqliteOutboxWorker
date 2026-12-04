@@ -26,7 +26,8 @@ public class OutboxProcessorWorker(
                 .Take(20)
                 .ToListAsync(stoppingToken);
 
-            if (batch.Count == 0) continue;
+            if (batch.Count == 0) 
+                continue;
 
             foreach (var item in batch)
             {
